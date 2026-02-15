@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Preparation To-Do App</title>
+    <link rel="stylesheet" href="Job.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>💼 Job Preparation To-Do App</h1>
+
+    <input type="text" id="taskInput" placeholder="Enter job preparation task">
+
+    <select id="category">
+        <option value="Study">Study</option>
+        <option value="Practice">Practice</option>
+        <option value="Interview">Interview</option>
+        <option value="Apply">Apply</option>
+    </select>
+
+    <button onclick="addTask()">Add</button>
+
+    <h2>⏳ Pending Tasks</h2>
+    <ul id="pendingTasks"></ul>
+
+    <h2>✅ Completed Tasks</h2>
+    <ul id="completedTasks"></ul>
+</div>
+
+<script src="Job.js"></script>
+</body>
+</html>

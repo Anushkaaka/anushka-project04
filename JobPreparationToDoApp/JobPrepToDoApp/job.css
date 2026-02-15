@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f5;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.container {
+    background: #ffffff;
+    width: 420px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.input-box {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+input, select {
+    padding: 8px;
+    flex: 1;
+}
+
+button {
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f3f6f9;
+    margin: 6px 0;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.task-time {
+    font-size: 12px;
+    color: gray;
+}
+
+.actions button {
+    margin-right: 5px;
+    font-size: 12px;
+}
